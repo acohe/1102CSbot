@@ -1,0 +1,95 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+env/
+ENV/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.next/
+out/
+build/
+.DS_Store
+*.pem
+
+# Environment
+.env
+.env.local
+.env.production
+.env.development
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Data
+data/raw/BIA/
+data/processed/
+data/embeddings/
+*.db
+*.sqlite
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Large files
+*.pdf
+*.docx
+*.xlsx
+*.pptx
+!backend/src/generation/templates/*.docx  # Keep template examples
+
+# BIA Source Files (large datasets)
+scripts/data/raw/BIA/Desktop/
+scripts/data/raw/BIA/IA Acq Ops/
+scripts/data/raw/BIA/SAMPLE CONTRACT FILES/
+scripts/data/raw/BIA/*.zip
+scripts/data/raw/BIA/Stafford/
